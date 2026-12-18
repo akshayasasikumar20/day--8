@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshayasasikumar20/day--8/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0228-summary-ranges](https://github.com/akshayasasikumar20/day--8/tree/master/0228-summary-ranges) |
 | [0948-bag-of-tokens](https://github.com/akshayasasikumar20/day--8/tree/master/0948-bag-of-tokens) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/akshayasasikumar20/day--8/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Greedy
